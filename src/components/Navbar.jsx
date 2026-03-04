@@ -36,9 +36,10 @@ useGSAP(() => {
         </nav>
 
         {/* fullscreen menu */}
-        <div className={`fixed z-20 inset-0 bg-black text-white flex flex-col items-center justify-center text-3xl gap-8 transition-transform duration-500 ${menuOpen ? 'translate-y-0' : '-translate-y-full'}`} onClick={()=> setMenuOpen(false)}>
+        <div className={`fixed z-20 inset-0 bg-black text-white flex flex-col items-center justify-center text-3xl gap-12 transition-transform duration-500 ${menuOpen ? 'translate-y-0' : '-translate-y-full'}`} onClick={()=> setMenuOpen(false)}>
             <Link to="/"  className='menu-link'>Home</Link>
             <Link to="/projects" className='menu-link'>Projects</Link>
+            <Link to="/gamedev" className='menu-link'>Game Dev</Link>
             <a href="mailto:horlartundhey@gmail.com" className='menu-link'>Contact</a>
         </div>
     </>
