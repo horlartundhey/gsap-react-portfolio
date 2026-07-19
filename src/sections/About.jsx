@@ -36,7 +36,7 @@ const About = () => {
         <div ref={aboutRef} className=' relative z-20 h-screen bg-white rounded-tl-[60px] rounded-tr-[60px]'>
             <div className="main-container py-4 lg:py-12 h-full flex justify-center items-center font-heading text-black text-xl md:text-3xl xl:text-4xl leading-[1.25]">
                 <p className='about-text text-center max-w-6xl'>
-                    With over 5+ years of experience building websites, from WordPress and React to custom web applications, I’ve learned that a website is more than just an online presence. It’s the foundation of your brand. A well-crafted website doesn’t just exist; it actively markets your business, communicates your value to customers and partners, and converts visitors into loyal customers. Whether I’m building from scratch or enhancing an existing platform, I focus on creating websites that are visually compelling, highly functional, and designed to connect with people in a meaningful way.
+                    With 5+ years of experience as a Full-Stack Software Engineer, I design and build production web applications using React, TypeScript, and Node.js, from responsive frontends to the REST APIs, databases, and integrations that power them. I’ve built and contributed to software across fintech, tax and revenue collection, education technology, and e-commerce, taking features from business requirements through implementation, testing, deployment, and maintenance. I’m especially drawn to backend engineering, API architecture, and building reliable, data-intensive systems that hold up in production.
                 </p>
             </div>
 

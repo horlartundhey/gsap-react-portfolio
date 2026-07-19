@@ -1,62 +1,39 @@
 import React from 'react'
 import projects from '../components/ProjectsData'
+import ProjectCard from '../components/ProjectCard'
 
 const Projects = () => {
+  const fullstackProjects = projects.filter((p) => p.type === 'fullstack')
+  const freelanceProjects = projects.filter((p) => p.type === 'freelance')
+
   return (
     <>
-        <div className='bg-white text-black'>
-            <div className="main-container py-28">
-                <h2 className="text-6xl lg:text-[8vw] font-heading font-bold leading-[1] tracking-tight text-center mb-4">Current Projects</h2>
-                <p className="text-center text-lg lg:text-xl max-w-2xl mx-auto text-gray-600 mb-12 lg:mb-20">Explore my portfolio of web development projects spanning educational platforms, SaaS applications, and corporate websites.</p>
-                
-                <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
-                    {projects.map(({id, name, image, link, category, description, features, technologies})=>(
-                        <div key={id} className='flex flex-col bg-gray-50 rounded-3xl overflow-hidden hover:shadow-xl transition-shadow duration-300'>
-                            <a href={link} target="_blank" rel="noopener noreferrer" className='overflow-hidden group block'>                            
-                                <img src={image} alt={name} className='w-full h-64 lg:h-80 object-cover transition-transform duration-500 group-hover:scale-105'/>
-                            </a>
-                            
-                            <div className='p-6 lg:p-8 flex flex-col gap-4'>
-                                <div className='flex items-start justify-between gap-4'>
-                                    <h3 className='text-2xl lg:text-3xl font-heading font-bold leading-tight'>{name}</h3>
-                                    <span className='bg-black text-white text-xs uppercase px-3 py-1.5 rounded-full whitespace-nowrap font-medium'>{category}</span>
-                                </div>
-                                
-                                <p className='text-gray-700 leading-relaxed'>{description}</p>
-                                
-                                <div>
-                                    <h4 className='font-heading font-semibold text-lg mb-2'>Key Features</h4>
-                                    <ul className='grid gap-2'>
-                                        {features.slice(0, 4).map((feature, index) => (
-                                            <li key={index} className='flex items-start gap-2 text-sm text-gray-700'>
-                                                <span className='text-black mt-1'>•</span>
-                                                <span>{feature}</span>
-                                            </li>
-                                        ))}
-                                    </ul>
-                                </div>
-                                
-                                <div>
-                                    <h4 className='font-heading font-semibold text-lg mb-3'>Technologies</h4>
-                                    <div className='flex flex-wrap gap-2'>
-                                        {technologies.map((tech, index) => (
-                                            <span key={index} className='bg-white border border-gray-300 px-3 py-1.5 rounded-full text-sm text-gray-800'>
-                                                {tech}
-                                            </span>
-                                        ))}
-                                    </div>
-                                </div>
-                                
-                                <a href={link} target="_blank" rel="noopener noreferrer" className='mt-2 inline-flex items-center gap-2 text-black font-heading font-semibold hover:gap-3 transition-all duration-300'>
-                                    View Project <span>→</span>
-                                </a>
-                            </div>
-                        </div>
-                    ))}
-                </div>
-            </div>
+      <div className='bg-white text-black'>
+        <div className="main-container py-28">
+          <h2 className="text-6xl lg:text-[8vw] font-heading font-bold leading-[1] tracking-tight text-center mb-4">Current Projects</h2>
+          <p className="text-center text-lg lg:text-xl max-w-2xl mx-auto text-gray-600 mb-12 lg:mb-20">Explore my portfolio of full-stack applications, APIs, and web platforms alongside freelance and client website work.</p>
 
+          <div className="mb-16 lg:mb-24">
+            <h3 className="text-3xl lg:text-4xl font-heading font-bold mb-2">Featured Engineering Work</h3>
+            <p className="text-gray-600 mb-8 lg:mb-12">Production applications, APIs, and platforms built as part of my full-stack engineering roles.</p>
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
+              {fullstackProjects.map((project) => (
+                <ProjectCard key={project.id} project={project} />
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h3 className="text-3xl lg:text-4xl font-heading font-bold mb-2">Freelance & Client Websites</h3>
+            <p className="text-gray-600 mb-8 lg:mb-12">Independent client work spanning WordPress builds, SaaS websites, and corporate sites.</p>
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
+              {freelanceProjects.map((project) => (
+                <ProjectCard key={project.id} project={project} />
+              ))}
+            </div>
+          </div>
         </div>
+      </div>
     </>
   )
 }

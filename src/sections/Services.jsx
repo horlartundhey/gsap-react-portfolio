@@ -11,7 +11,7 @@ const Services = () => {
     <>
         <div className='bg-white text-black'>
             <div className="main-container pb-8 lg:pb-12">
-                <h3>Services In Details</h3>
+                <h3>What I Do</h3>
             </div>
         </div>
 
@@ -21,14 +21,14 @@ const Services = () => {
                     {/* left side */}
                     <div className='flex gap-6'>
                         <span className='text-gray-400 text-lg lg:text-2xl font-heading tracking-wide block mb-4'>01</span>
-                        <h2 className='text-[8vw] md:text-6xl font-heading font-bold leading-[1]'>Web Design <br /> & Development</h2>
+                        <h2 className='text-[8vw] md:text-6xl font-heading font-bold leading-[1]'>Full-Stack Web <br /> Applications</h2>
                     </div>
 
 
                     {/* right side */}
                     <div className='flex items-center'>
                         <p className='text-lg lg:text-xl leading-relaxed'>
-                            Strategic, responsive websites built to represent your brand, communicate your value, and convert visitors into customers. Designed for performance, usability, and long-term growth.
+                            End-to-end web applications built with React, TypeScript, and Node.js, from responsive, reusable frontends to the services and business logic that power them in production.
                         </p>
                         
                     </div>
@@ -40,14 +40,14 @@ const Services = () => {
                     {/* left side */}
                     <div className='flex gap-6'>
                         <span className='text-gray-400 text-lg lg:text-2xl font-heading tracking-wide block mb-4'>02</span>
-                        <h2 className='text-[8vw] md:text-6xl font-heading font-bold leading-[1]'>WordPress Development</h2>
+                        <h2 className='text-[8vw] md:text-6xl font-heading font-bold leading-[1]'>API & Backend <br /> Engineering</h2>
                     </div>
 
 
                     {/* right side */}
                     <div className='flex items-center'>
                         <p className='text-lg lg:text-xl leading-relaxed'>
-                            Custom WordPress builds, theme customization, and optimization for businesses that need flexibility, easy content management, and a professional online presence that scales.
+                            REST API design, authentication and authorization, webhooks, and third-party integrations, built to support reliable, secure, and maintainable application workflows.
                         </p>
                         
                     </div>
@@ -59,14 +59,14 @@ const Services = () => {
                     {/* left side */}
                     <div className='flex gap-6'>
                         <span className='text-gray-400 text-lg lg:text-2xl font-heading tracking-wide block mb-4'>03</span>
-                        <h2 className='text-[8vw] md:text-6xl font-heading font-bold leading-[1]'>Custom Web Applications</h2>
+                        <h2 className='text-[8vw] md:text-6xl font-heading font-bold leading-[1]'>Database & Cloud <br /> Architecture</h2>
                     </div>
 
 
                     {/* right side */}
                     <div className='flex items-center'>
                         <p className='text-lg lg:text-xl leading-relaxed'>
-                            Modern web applications built with technologies create interactive experiences, automate workflows, and solve real business problems.
+                            Database design and query optimization across SQL and NoSQL systems, deployed and managed with Docker, AWS, and CI/CD pipelines for reliable production delivery.
                         </p>
                         
                     </div>

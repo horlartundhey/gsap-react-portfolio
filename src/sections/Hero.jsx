@@ -82,8 +82,11 @@ const Hero = () => {
             <div className='main-container h-screen lg:py-12 flex flex-col lg:justify-center items-start max-lg:pt-40'>
                 <h1 className='text-3xl lg:text-[3.2vw] uppercase font-heading font-semibold'>Olatunde Ibitoye</h1>
 
-                <h2 className='text-6xl lg:text-[8vw] font-heading font-bold leading-[1] tracking-tight mt-3 mb-6'>Web Developer <br /> & <span className='text-stroke'>Designer</span></h2>
-                <GradientButton text="Let's Talk" link="mailto:horlartundhey@gmail.com" className='gradient-btn'/>
+                <h2 className='text-6xl lg:text-[8vw] font-heading font-bold leading-[1] tracking-tight mt-3 mb-6'>Full-Stack <br /> Software <span className='text-stroke'>Engineer</span></h2>
+                <div className='flex flex-wrap gap-4'>
+                    <GradientButton text="Let's Talk" link="mailto:horlartundhey@gmail.com" className='gradient-btn'/>
+                    <GradientButton text="Download Resume" link="/olatunde-ibitoye-resume.pdf" target="_blank" rel="noopener noreferrer" className='gradient-btn btn-light'/>
+                </div>
             </div>
 
             <div className="star absolute -z-10 top-80 lg:top-32 right-[-35%] lg:right-[-10%]">
